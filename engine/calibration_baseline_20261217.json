@@ -1,0 +1,42 @@
+{
+  "snapshot_date": "2026-12-17",
+  "privacy_status": "AGGREGATE_ONLY_ZERO_PII_ZERO_DOMAINS",
+  "orders_audit": {
+    "total_non_test_checkouts": 338,
+    "paid_total": 96,
+    "true_new_customer_first_orders": 89,
+    "true_repeat_orders_excluded": 7,
+    "single_touch_verified_first_orders": 70,
+    "callback_race_anomalies_detected": 1
+  },
+  "calibrated_params_v2_3": {
+    "kappa_click": 4.0,
+    "kappa_r": 5.66,
+    "kappa_a": 45.25,
+    "kappa_h": 90.51,
+    "kappa_x34_decision": 20.0,
+    "kappa_w_grid": [
+      200.0,
+      500.0,
+      1000.0
+    ],
+    "overdispersion_phi": [
+      4.01,
+      1.73,
+      1.2,
+      1.0
+    ],
+    "phi_x34": 1.04,
+    "gamma_reserve_default": 0.5,
+    "holdout_rate": 0.15,
+    "holdout_caps_usd": {
+      "US": 120.0,
+      "PR": 80.0
+    }
+  },
+  "prior_pool_sanitization": {
+    "total_bound_crs_with_spend": 136,
+    "clean_crs_for_fitting": 124,
+    "rejected_outliers_count": 12
+  }
+}

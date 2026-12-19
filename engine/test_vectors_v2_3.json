@@ -1,0 +1,85 @@
+{
+  "version": "v2.3-production-calibrated",
+  "monotonicity_H_curve": [
+    {
+      "H": 0,
+      "D": -34.39,
+      "pi_win": 0.0228,
+      "poas_mean": 0.2401,
+      "action": "停"
+    },
+    {
+      "H": 1,
+      "D": -23.83,
+      "pi_win": 0.0493,
+      "poas_mean": 0.3441,
+      "action": "停"
+    },
+    {
+      "H": 2,
+      "D": -10.6,
+      "pi_win": 0.0864,
+      "poas_mean": 0.4454,
+      "action": "停"
+    },
+    {
+      "H": 3,
+      "D": 5.26,
+      "pi_win": 0.1299,
+      "poas_mean": 0.5432,
+      "action": "继续测试"
+    },
+    {
+      "H": 5,
+      "D": 42.75,
+      "pi_win": 0.2214,
+      "poas_mean": 0.7249,
+      "action": "继续测试"
+    },
+    {
+      "H": 8,
+      "D": 110.74,
+      "pi_win": 0.3559,
+      "poas_mean": 0.9788,
+      "action": "继续测试"
+    }
+  ],
+  "split_triage_F3_suspects_at_53vis": [
+    "③ 进站不加购"
+  ],
+  "split_triage_F3_causes_at_90vis": [
+    "③ 进站不加购"
+  ],
+  "guard_48h_s0007_C0001": {
+    "without_guard": "停",
+    "with_guard": "继续测试",
+    "D": -10.77
+  },
+  "session_denominator_audit": {
+    "attempts_all_sessions": 338,
+    "paid": 96,
+    "explicit_failed": 40,
+    "silent_unpaid": 202,
+    "session_success_rate": 0.28402366863905326
+  },
+  "callback_race_count": 1,
+  "claim_evaluator_test": {
+    "delta_match": 0,
+    "failed_claims": [
+      {
+        "type": "NO_BNPL_VIOLATION",
+        "detail": "命中禁用分期词条: klarna"
+      },
+      {
+        "type": "NO_BNPL_VIOLATION",
+        "detail": "命中禁用分期词条: pay in 4"
+      },
+      {
+        "type": "MIN_PRICE_CLAIM",
+        "claimed": 20.0,
+        "actual_min_core": 26.0
+      }
+    ],
+    "min_core_peptide_price": 26.0
+  }
+}

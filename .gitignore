@@ -1,0 +1,14 @@
+# Security & Privacy Hard Guardrails — NEVER commit live DBs, raw order CSVs, or secrets
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.pem
+*.key
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.DS_Store
+raw_exports/
+customer_pii/
